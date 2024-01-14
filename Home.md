@@ -29,3 +29,13 @@ Welcome to the lambdalisue wiki!
 > > > >
 > > > > > [!CAUTION]
 > > > > > Negative potential consequences of an action.
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+> Highlights information that users should take into account, even when skimming.
+>
+> Highlights information that users should take into account, even when skimming.
+> Highlights information that users should take into account, even when skimming.
+>
+> Highlights information that users should take into account, even when skimming.
+> Highlights information that users should take into account, even when skimming.
